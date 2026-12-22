@@ -1,0 +1,57 @@
+{
+  "faqs": [
+    {
+      "id": "reset_elearning",
+      "label": "Reset Password E-learning",
+      "keywords": ["reset password elearning", "reset password e-learning", "lupa password elearning", "lupa password e-learning", "lupa sandi elearning"],
+      "exclude_keywords": ["expired", "kadaluarsa", "2 menit", "terblokir", "gagal autentikasi"],
+      "title": "Cara Reset Password E-learning",
+      "answer": "1. Buka halaman login E-learning UNSRI, lalu pilih menu **Lupa Password / Reset**.\n2. Masukkan email kampus UNSRI atau username yang terdaftar, kemudian cek kotak masuk (atau folder *Spam*).\n3. Klik tautan reset sesegera mungkin sebelum masa berlakunya habis dan buat password baru.\n4. Jika email reset tidak masuk atau akun berstatus terblokir, siapkan **NIM dan screenshot kendala** untuk dilaporkan ke admin UPT TIK."
+    },
+    {
+      "id": "setting_email",
+      "label": "Setting Email UNSRI",
+      "keywords": ["setting email unsri", "atur email unsri", "pasang email unsri", "setting email kampus", "login email unsri di hp"],
+      "exclude_keywords": ["bentrok", "gagal autentikasi", "iphone dan laptop", "windows dan iphone"],
+      "title": "Setting Email UNSRI di HP / Laptop",
+      "answer": "1. Tambahkan akun Google baru (jangan menimpa akun Gmail pribadi yang sudah ada).\n2. Masukkan alamat email kampus lengkap (`@student.unsri.ac.id` atau `@unsri.ac.id`).\n3. Jika muncul pesan gagal autentikasi di HP setelah ganti password, hapus akun tersebut dari pengaturan HP lalu login ulang.\n4. Di laptop, gunakan **Chrome Profile** terpisah antara email pribadi dan email UNSRI agar Google Drive atau Meet tidak bentrok."
+    },
+    {
+      "id": "kendala_simak",
+      "label": "Kendala SIMAK",
+      "keywords": ["kendala simak", "simak error", "simak lambat", "tidak bisa buka simak", "simak bermasalah"],
+      "exclude_keywords": ["ukt", "muter terus", "sinkron", "browser apa"],
+      "title": "Penanganan Awal Kendala SIMAK",
+      "answer": "1. Coba bersihkan *cache/cookies* browser atau akses SIMAK melalui jendela **Incognito / Private**.\n2. Pastikan koneksi stabil dan coba ulang beberapa menit jika sedang jam sibuk (misalnya awal semester / masa KRS).\n3. Untuk kasus jadwal mata kuliah, nilai, atau validasi KRS, silakan berkoordinasi dengan bagian akademik fakultas/prodi."
+    },
+    {
+      "id": "lapor_admin",
+      "label": "Lapor Admin / SSO",
+      "keywords": ["lapor admin", "kontak admin", "hubungi tik", "checklist sso", "lapor sso"],
+      "exclude_keywords": [],
+      "title": "Checklist Sebelum Lapor ke Admin UPT TIK",
+      "answer": "Siapkan data berikut agar penanganan lebih cepat:\n1. **NIM dan nama lengkap** sesuai data akademik.\n2. **Alamat email UNSRI** yang digunakan.\n3. **Jenis layanan** yang bermasalah (SIMAK / E-learning / Email / SSO).\n4. **Screenshot pesan error** (pastikan *tidak menampilkan password* atau data sensitif lainnya)."
+    }
+  ],
+  "non_tik_keywords": [
+    "magang",
+    "kerja praktik",
+    "kp",
+    "skripsi",
+    "proposal",
+    "yudisium",
+    "wisuda",
+    "beasiswa",
+    "cuti kuliah",
+    "dosen pembimbing",
+    "dospem",
+    "krs manual",
+    "transkrip",
+    "jadwal kuliah",
+    "ruang kelas",
+    "pindah prodi",
+    "legalisir",
+    "cicilan ukt",
+    "keringanan ukt"
+  ]
+}
