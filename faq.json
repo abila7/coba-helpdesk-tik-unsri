@@ -20,9 +20,17 @@
       "id": "kendala_simak",
       "label": "Kendala SIMAK",
       "keywords": ["simak", "simaku"],
-      "exclude_keywords": ["ukt", "muter terus", "sinkron", "browser apa"],
+      "exclude_keywords": ["ukt", "muter terus", "sinkron", "browser apa", "krs"],
       "title": "Penanganan Awal Kendala SIMAK",
       "answer": "1. Coba bersihkan *cache/cookies* browser atau akses SIMAK melalui jendela **Incognito / Private**.\n2. Pastikan koneksi stabil dan coba ulang beberapa menit jika sedang jam sibuk (misalnya awal semester / masa KRS).\n3. Untuk kasus jadwal mata kuliah, nilai, atau validasi KRS, silakan berkoordinasi dengan bagian akademik fakultas/prodi."
+    },
+    {
+      "id": "kendala_krs",
+      "label": "Kendala Teknis KRS",
+      "keywords": ["krs", "isi krs", "simpan krs", "error krs", "gagal krs", "krs error"],
+      "exclude_keywords": ["manual", "validasi", "acc", "kuota", "kelas penuh", "bentrok", "tambah mata kuliah", "hapus mata kuliah"],
+      "title": "Penanganan Awal Kendala Teknis KRS",
+      "answer": "1. Coba buka menu KRS lewat mode **Incognito / Private** atau bersihkan *cache* browser.\n2. Jika halaman lambat/gagal memuat saat masa puncak pengisian KRS, tunggu beberapa menit lalu *refresh* (hindari klik tombol Simpan berkali-kali).\n3. Jika muncul pesan error sistem (seperti *session expired* atau tombol tidak berfungsi), **screenshot pesan errornya** lalu laporkan ke admin UPT TIK dengan menyertakan NIM dan waktu kejadian.\n4. *Catatan:* Jika kendalanya berupa **validasi/ACC KRS, kuota kelas penuh, atau jadwal bentrok**, silakan hubungi **Dosen PA atau bagian akademik fakultas/prodi**."
     },
     {
       "id": "lapor_admin",
@@ -30,10 +38,16 @@
       "keywords": ["lapor", "admin", "sso", "kontak", "hubungi tik", "tidak bisa login", "gagal login"],
       "exclude_keywords": [],
       "title": "Checklist Sebelum Lapor ke Admin UPT TIK",
-      "answer": "Siapkan data berikut agar penanganan lebih cepat:\n1. **NIM dan nama lengkap** sesuai data akademik.\n2. **Alamat email UNSRI** yang digunakan.\n3. **Jenis layanan** yang bermasalah (SIMAK / E-learning / Email / SSO).\n4. **Screenshot pesan error** (pastikan *tidak menampilkan password* atau data sensitif lainnya)."
+      "answer": "Siapkan data berikut agar penanganan lebih cepat:\n1. **NIM dan nama lengkap** sesuai data akademik.\n2. **Alamat email UNSRI** yang digunakan.\n3. **Jenis layanan** yang bermasalah (SIMAK / KRS / E-learning / Email / SSO).\n4. **Screenshot pesan error** (pastikan *tidak menampilkan password* atau data sensitif lainnya)."
     }
   ],
   "non_tik_keywords": [
+    "krs manual",
+    "validasi krs",
+    "acc krs",
+    "kuota kelas",
+    "kelas penuh",
+    "bentrok jadwal",
     "magang",
     "kerja praktik",
     "kp",
@@ -45,7 +59,6 @@
     "cuti kuliah",
     "dosen pembimbing",
     "dospem",
-    "krs manual",
     "transkrip",
     "jadwal kuliah",
     "ruang kelas",
