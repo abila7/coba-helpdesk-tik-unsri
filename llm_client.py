@@ -32,7 +32,7 @@ def ask_ai(
     prompt: str,
     chat_history: Optional[list] = None,
     image: Optional[Image.Image] = None,
-    model_name: str = "gemini-2.5-flash",
+    model_name: str = "gemini-3.5-flash-lite",
 ) -> str:
     """
     Memanggil Gemini API (free tier) secara terpisah dari app.py
